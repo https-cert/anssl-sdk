@@ -15,7 +15,7 @@ import (
 	"fmt"
 )
 
-// CertificateKeyAlgorithm 对外统一的证书密钥算法。
+// CertificateKeyAlgorithm 网站证书密钥算法。新申请默认 EC384；使用 RSA 时建议 3072 位及以上。
 type CertificateKeyAlgorithm string
 
 // List of CertificateKeyAlgorithm
@@ -24,6 +24,7 @@ const (
 	CERTIFICATEKEYALGORITHM_EC384   CertificateKeyAlgorithm = "EC384"
 	CERTIFICATEKEYALGORITHM_RSA2048 CertificateKeyAlgorithm = "RSA2048"
 	CERTIFICATEKEYALGORITHM_RSA4096 CertificateKeyAlgorithm = "RSA4096"
+	CERTIFICATEKEYALGORITHM_RSA3072 CertificateKeyAlgorithm = "RSA3072"
 )
 
 // All allowed values of CertificateKeyAlgorithm enum
@@ -32,6 +33,7 @@ var AllowedCertificateKeyAlgorithmEnumValues = []CertificateKeyAlgorithm{
 	"EC384",
 	"RSA2048",
 	"RSA4096",
+	"RSA3072",
 }
 
 func (v *CertificateKeyAlgorithm) UnmarshalJSON(src []byte) error {

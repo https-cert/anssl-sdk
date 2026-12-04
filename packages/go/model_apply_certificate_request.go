@@ -44,7 +44,7 @@ func NewApplyCertificateRequest(domains []string) *ApplyCertificateRequest {
 	this.Domains = domains
 	var ca CertificateAuthority = CERTIFICATEAUTHORITY_LETS_ENCRYPT
 	this.Ca = &ca
-	var keyAlgorithm CertificateKeyAlgorithm = CERTIFICATEKEYALGORITHM_EC256
+	var keyAlgorithm CertificateKeyAlgorithm = CERTIFICATEKEYALGORITHM_EC384
 	this.KeyAlgorithm = &keyAlgorithm
 	var verificationType VerificationType = VERIFICATIONTYPE_DNS
 	this.VerificationType = &verificationType
@@ -60,7 +60,7 @@ func NewApplyCertificateRequestWithDefaults() *ApplyCertificateRequest {
 	this.Action = &action
 	var ca CertificateAuthority = CERTIFICATEAUTHORITY_LETS_ENCRYPT
 	this.Ca = &ca
-	var keyAlgorithm CertificateKeyAlgorithm = CERTIFICATEKEYALGORITHM_EC256
+	var keyAlgorithm CertificateKeyAlgorithm = CERTIFICATEKEYALGORITHM_EC384
 	this.KeyAlgorithm = &keyAlgorithm
 	var verificationType VerificationType = VERIFICATIONTYPE_DNS
 	this.VerificationType = &verificationType

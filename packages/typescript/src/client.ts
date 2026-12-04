@@ -7,6 +7,7 @@ import type {
   CertificateActionData,
   CertificateDetail,
   CertificateDownload,
+  CertificateKeyAlgorithm,
   CertificateListData,
   CertificateOperation,
   CheckDomainData,
@@ -59,8 +60,8 @@ export interface ApplyCertificateInput {
   domains: string[];
   /** ca 是可选证书颁发机构。 */
   ca?: "LetsEncrypt" | "ZeroSSL" | "Google" | "SSLCom" | "Actalis";
-  /** keyAlgorithm 是可选公开密钥算法。 */
-  keyAlgorithm?: "EC256" | "EC384" | "RSA2048" | "RSA4096";
+  /** keyAlgorithm 是网站证书密钥算法，省略时由服务端选择 EC384。 */
+  keyAlgorithm?: CertificateKeyAlgorithm;
   /** verificationType 是可选 ACME 验证方式。 */
   verificationType?: "dns" | "http";
   /** requestKey 是可选用户范围幂等键。 */

@@ -33,7 +33,7 @@ use \Anssl\ObjectSerializer;
  * CertificateKeyAlgorithm Class Doc Comment
  *
  * @category Class
- * @description 对外统一的证书密钥算法。
+ * @description 网站证书密钥算法。新申请默认 EC384；使用 RSA 时建议 3072 位及以上。
  * @package  Anssl
  * @author   OpenAPI Generator team
  * @link     https://openapi-generator.tech
@@ -51,6 +51,8 @@ class CertificateKeyAlgorithm
 
     public const RSA4096 = 'RSA4096';
 
+    public const RSA3072 = 'RSA3072';
+
     /**
      * Gets allowable values of the enum
      * @return string[]
@@ -61,7 +63,8 @@ class CertificateKeyAlgorithm
             self::EC256,
             self::EC384,
             self::RSA2048,
-            self::RSA4096
+            self::RSA4096,
+            self::RSA3072
         ];
     }
 }

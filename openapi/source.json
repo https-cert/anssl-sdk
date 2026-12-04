@@ -2,9 +2,11 @@
   "contractVersion": "1.0.0",
   "openapiVersion": "3.0.3",
   "backendRepository": "https://github.com/https-cert/cert",
-  "backendRevision": "9602b15c68a77b27580dfa72a4c1d6f389897d41",
+  "backendRevision": "36dd4630338272c70122ae9aa865f2e32b175ddb",
   "backendPath": "openapi/anssl.openapi.yaml",
-  "sha256": "b64ca983531d46fe01f9132f9e4d7a7e038647db3d60fbf5047839fbef19de73",
-  "syncedAt": "2026-07-17T10:50:01+08:00",
-  "status": "working-tree"
+  "sha256": "a24a978be65c8a78c3ec11854fcb8440acf3407fcb309965073509fd29800496",
+  "syncedAt": "2026-12-04T15:41:26+08:00",
+  "status": "working-tree",
+  "syncScope": "仅同步证书申请密钥算法变更；其余接口沿用原 SDK 快照。",
+  "backendWorkingTreeSha256": "12db3c569d00bed6f2c598a43f2df9f34a3c4ed74d16134ecbd25164adda6740"
 }

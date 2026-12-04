@@ -9,7 +9,7 @@ const client = new AnsslClient({ accessKey: process.env.ANSSL_ACCESS_KEY! });
 const result = await client.certificates.apply({
   domains: ["example.com"],
   ca: "LetsEncrypt",
-  keyAlgorithm: "EC256",
+  keyAlgorithm: "EC384",
   verificationType: "dns",
   requestKey: createRequestKey("apply"),
 });

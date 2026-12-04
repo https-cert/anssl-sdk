@@ -27,9 +27,9 @@ using OpenAPIDateConverter = Anssl.Client.OpenAPIDateConverter;
 namespace Anssl.Model
 {
     /// <summary>
-    /// 对外统一的证书密钥算法。
+    /// 网站证书密钥算法。新申请默认 EC384；使用 RSA 时建议 3072 位及以上。
     /// </summary>
-    /// <value>对外统一的证书密钥算法。</value>
+    /// <value>网站证书密钥算法。新申请默认 EC384；使用 RSA 时建议 3072 位及以上。</value>
     [JsonConverter(typeof(StringEnumConverter))]
     public enum CertificateKeyAlgorithm
     {
@@ -55,7 +55,13 @@ namespace Anssl.Model
         /// Enum RSA4096 for value: RSA4096
         /// </summary>
         [EnumMember(Value = "RSA4096")]
-        RSA4096 = 4
+        RSA4096 = 4,
+
+        /// <summary>
+        /// Enum RSA3072 for value: RSA3072
+        /// </summary>
+        [EnumMember(Value = "RSA3072")]
+        RSA3072 = 5
     }
 
 }

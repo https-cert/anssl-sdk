@@ -20,7 +20,7 @@ from typing_extensions import Self
 
 class CertificateKeyAlgorithm(str, Enum):
     """
-    对外统一的证书密钥算法。
+    网站证书密钥算法。新申请默认 EC384；使用 RSA 时建议 3072 位及以上。
     """
 
     """
@@ -30,6 +30,7 @@ class CertificateKeyAlgorithm(str, Enum):
     EC384 = 'EC384'
     RSA2048 = 'RSA2048'
     RSA4096 = 'RSA4096'
+    RSA3072 = 'RSA3072'
 
     @classmethod
     def from_json(cls, json_str: str) -> Self:

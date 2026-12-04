@@ -95,7 +95,7 @@ public class ApplyCertificateRequest {
 
   public static final String JSON_PROPERTY_KEY_ALGORITHM = "keyAlgorithm";
   @javax.annotation.Nullable
-  private CertificateKeyAlgorithm keyAlgorithm = CertificateKeyAlgorithm.EC256;
+  private CertificateKeyAlgorithm keyAlgorithm = CertificateKeyAlgorithm.EC384;
 
   public static final String JSON_PROPERTY_VERIFICATION_TYPE = "verificationType";
   @javax.annotation.Nullable

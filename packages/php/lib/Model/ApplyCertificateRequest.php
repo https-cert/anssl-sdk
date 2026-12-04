@@ -290,7 +290,7 @@ class ApplyCertificateRequest implements ModelInterface, ArrayAccess, \JsonSeria
         $this->setIfExists('action', $data ?? [], 'apply');
         $this->setIfExists('domains', $data ?? [], null);
         $this->setIfExists('ca', $data ?? [], CertificateAuthority::LETS_ENCRYPT);
-        $this->setIfExists('keyAlgorithm', $data ?? [], CertificateKeyAlgorithm::EC256);
+        $this->setIfExists('keyAlgorithm', $data ?? [], CertificateKeyAlgorithm::EC384);
         $this->setIfExists('verificationType', $data ?? [], VerificationType::DNS);
         $this->setIfExists('requestKey', $data ?? [], null);
     }

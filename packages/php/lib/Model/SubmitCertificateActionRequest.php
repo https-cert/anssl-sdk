@@ -296,7 +296,7 @@ class SubmitCertificateActionRequest implements ModelInterface, ArrayAccess, \Js
         $this->setIfExists('action', $data ?? [], null);
         $this->setIfExists('domains', $data ?? [], null);
         $this->setIfExists('ca', $data ?? [], CertificateAuthority::LETS_ENCRYPT);
-        $this->setIfExists('keyAlgorithm', $data ?? [], CertificateKeyAlgorithm::EC256);
+        $this->setIfExists('keyAlgorithm', $data ?? [], CertificateKeyAlgorithm::EC384);
         $this->setIfExists('verificationType', $data ?? [], VerificationType::DNS);
         $this->setIfExists('requestKey', $data ?? [], null);
         $this->setIfExists('certKey', $data ?? [], null);
